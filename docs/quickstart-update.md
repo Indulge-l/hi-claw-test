@@ -41,3 +41,15 @@ openclaw worker create --name my-worker --role coding
 
 - 文档：https://docs.openclaw.ai
 - 社区：https://discord.com/invite/clawd
+
+## 常见问题
+
+### Q: 如何配置 Worker 的技能？
+A: 使用 `openclaw worker skills add` 命令添加技能。
+
+### Q: 如何查看任务进度？
+A: 在 Matrix 房间中询问 Manager 或查看任务目录的 `meta.json` 文件。
+
+## 贡献指南
+
+欢迎提交 Issue 和 Pull Request！
